@@ -1,6 +1,6 @@
-## Hi, I'm Khai 👋
+## Hi, I'm Khai. You can call Kai 👋
 
-Backend developer from Ho Chi Minh City. I built and maintained features on a live multi-tenant ERP / inventory platform (C#, ASP.NET Web API, SQL Server, RabbitMQ).
+A Full-stack developer from Ho Chi Minh City. I built and maintained features on a live multi-tenant ERP / inventory platform (C#, ASP.NET Web API, SQL Server, RabbitMQ).
 
 ### What I work with
 - **Backend:** C#, ASP.NET Web API, Entity Framework, Python (FastAPI)
